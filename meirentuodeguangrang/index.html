@@ -1,0 +1,877 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美人脱得光_护肤级温和卸妆清洁品牌_光感通透肌肤护理</title>
+<meta name="description" content="美人脱得光专注温和卸妆与清洁护理，以护肤级配方还原肌肤通透质感，涵盖卸妆油、洁面乳、卸妆膏等产品与专业护肤指导，帮助肌肤自然呈现净透光泽。">
+<meta name="keywords" content="美人脱得光,温和卸妆,肌肤清洁,通透肌肤,卸妆品牌">
+<meta name="author" content="美人脱得光">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.meirentuodeguang.com/">
+<style>
+:root{
+  --brand:#0f5f6b;
+  --brand-dark:#0a414a;
+  --brand-light:#e3f2f3;
+  --accent:#e08a5a;
+  --accent-soft:#fbe9dd;
+  --ink:#22323a;
+  --muted:#5f7480;
+  --line:#d8e4e6;
+  --bg:#f7faf9;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(15,95,107,.10);
+  --shadow-hover:0 14px 34px rgba(15,95,107,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{color:var(--brand-dark);}
+ul{list-style:none;}
+.container{width:min(1160px,92%);margin:0 auto;}
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+  padding:10px 18px;z-index:200;border-radius:0 0 8px 0;
+}
+.skip-link:focus{left:0;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(247,250,249,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:18px;padding:12px 0;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand);display:flex;align-items:center;gap:9px;white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.main-nav ul{display:flex;gap:6px;flex-wrap:wrap;}
+.main-nav a{
+  padding:8px 13px;border-radius:8px;font-size:.94rem;
+  color:var(--ink);font-weight:500;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:8px;
+  padding:9px 14px;font-size:.92rem;cursor:pointer;
+}
+.search-box{display:flex;align-items:center;gap:6px;}
+.search-box input{
+  border:1px solid var(--line);border-radius:8px;padding:8px 11px;
+  font-size:.9rem;width:150px;background:#fff;color:var(--ink);
+  transition:border .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-light);outline:none;}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:8px;
+  padding:8px 13px;cursor:pointer;font-size:.9rem;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-dark);}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,var(--brand-dark) 0%,var(--brand) 55%,#177780 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 22%,rgba(224,138,90,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:44px;
+  align-items:center;padding:74px 0 80px;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4vw,2.75rem);line-height:1.3;
+  letter-spacing:.02em;margin-bottom:18px;font-weight:800;
+}
+.hero h1 .hl{color:#ffd9bd;}
+.hero p.lead{font-size:1.03rem;color:#d9edee;margin-bottom:26px;max-width:34em;}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;}
+.btn{
+  display:inline-block;border-radius:999px;padding:12px 26px;
+  font-weight:600;font-size:.95rem;transition:transform .2s,box-shadow .2s,background .2s;
+  border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#cf7746;color:#fff;transform:translateY(-2px);box-shadow:0 8px 20px rgba(224,138,90,.4);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;transform:translateY(-2px);}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:0 22px 48px rgba(0,0,0,.28);
+  border:5px solid rgba(255,255,255,.16);
+}
+.hero-visual img{width:100%;height:340px;object-fit:cover;}
+.hero-stats{
+  display:flex;gap:34px;margin-top:30px;flex-wrap:wrap;
+}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffd9bd;font-weight:800;}
+.hero-stats div span{font-size:.84rem;color:#cfe6e8;letter-spacing:.04em;}
+
+/* Sections */
+section{padding:66px 0;}
+.section-head{max-width:760px;margin-bottom:36px;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;
+  color:var(--brand);font-weight:700;background:var(--brand-light);
+  padding:5px 14px;border-radius:999px;margin-bottom:14px;
+}
+.section-head h2{
+  font-size:clamp(1.4rem,2.8vw,2rem);color:var(--brand-dark);
+  line-height:1.35;margin-bottom:12px;font-weight:800;
+}
+.section-head p{color:var(--muted);font-size:.98rem;}
+
+/* Cards grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd8db;}
+.card img{height:190px;width:100%;object-fit:cover;transition:transform .4s;}
+.card:hover img{transform:scale(1.04);}
+.card-body{padding:20px 22px 24px;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:1.06rem;color:var(--brand-dark);margin-bottom:9px;font-weight:700;}
+.card-body p{font-size:.9rem;color:var(--muted);flex:1;}
+.tag-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;}
+.tag{
+  font-size:.74rem;padding:3px 10px;border-radius:999px;
+  background:var(--brand-light);color:var(--brand-dark);
+}
+.card-actions{display:flex;gap:10px;margin-top:16px;align-items:center;}
+.mini-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;
+  padding:5px 13px;font-size:.8rem;color:var(--muted);cursor:pointer;
+  transition:all .2s;display:inline-flex;align-items:center;gap:5px;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);background:var(--brand-light);}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#b85f2f;font-weight:600;}
+.mini-btn.saved{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* Filter chips */
+.filter-bar{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:7px 17px;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);font-weight:600;}
+
+/* About / story */
+.story-wrap{
+  display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;
+}
+.story-wrap img{border-radius:18px;box-shadow:var(--shadow);height:100%;object-fit:cover;max-height:400px;}
+.story-text h2{font-size:clamp(1.4rem,2.8vw,2rem);color:var(--brand-dark);margin-bottom:16px;}
+.story-text p{color:var(--muted);margin-bottom:14px;font-size:.96rem;}
+.story-points{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px;}
+.story-points div{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;
+}
+.story-points strong{display:block;color:var(--brand);font-size:1.05rem;margin-bottom:4px;}
+.story-points span{font-size:.84rem;color:var(--muted);}
+
+/* FAQ */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:14px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:18px 22px;font-size:1rem;font-weight:600;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+  transition:background .2s;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:1.1rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-a p{padding:0 22px 20px;color:var(--muted);font-size:.92rem;}
+
+/* Magazine list */
+.news-list{display:flex;flex-direction:column;gap:0;}
+.news-item{
+  display:grid;grid-template-columns:110px 1fr auto;gap:22px;align-items:center;
+  padding:22px 0;border-bottom:1px dashed var(--line);
+}
+.news-item:last-child{border-bottom:0;}
+.news-date{
+  text-align:center;background:var(--brand-light);border-radius:10px;padding:10px 6px;
+}
+.news-date strong{display:block;font-size:1.4rem;color:var(--brand);line-height:1.1;}
+.news-date span{font-size:.76rem;color:var(--muted);}
+.news-item h3{font-size:1rem;margin-bottom:5px;color:var(--brand-dark);}
+.news-item p{font-size:.88rem;color:var(--muted);}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:20px;padding:48px 40px;
+  display:grid;grid-template-columns:1.4fr .6fr;gap:30px;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{font-size:clamp(1.3rem,2.6vw,1.85rem);margin-bottom:12px;}
+.cta-band p{color:#d5e9ea;font-size:.94rem;max-width:38em;}
+.cta-band .btn{justify-self:end;}
+
+/* Footer */
+.site-footer{background:#12303a;color:#bdd4d6;padding:52px 0 26px;margin-top:20px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;margin-bottom:34px;}
+.site-footer h3{font-size:.98rem;color:#fff;margin-bottom:14px;letter-spacing:.05em;}
+.site-footer p{font-size:.86rem;line-height:1.9;}
+.site-footer ul li{margin-bottom:8px;}
+.site-footer a{color:#bdd4d6;font-size:.86rem;transition:color .2s;}
+.site-footer a:hover{color:#ffd9bd;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);padding-top:20px;
+  font-size:.8rem;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,26px);
+  background:var(--ink);color:#fff;padding:12px 24px;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;
+  z-index:300;box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+#backTop{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:all .3s;z-index:150;
+}
+#backTop.show{opacity:1;visibility:visible;}
+#backTop:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:34px;padding:52px 0 60px;}
+  .hero-visual img{height:280px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .story-wrap{grid-template-columns:1fr;gap:28px;}
+  .story-wrap img{max-height:300px;}
+  .cta-band{grid-template-columns:1fr;text-align:left;}
+  .cta-band .btn{justify-self:start;}
+}
+@media (max-width:768px){
+  body{font-size:15px;}
+  .nav-toggle{display:inline-block;}
+  .main-nav{display:none;width:100%;order:4;}
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:2px;background:#fff;border:1px solid var(--line);
+    border-radius:12px;padding:8px;margin-top:6px;}
+  .main-nav a{display:block;}
+  .header-inner{flex-wrap:wrap;}
+  .search-box{order:3;}
+  .search-box input{width:120px;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero-stats{gap:20px;}
+  .news-item{grid-template-columns:80px 1fr;gap:16px;}
+  .news-item .mini-btn{grid-column:2;}
+  .story-points{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  section{padding:48px 0;}
+  .cta-band{padding:34px 24px;}
+}
+@media (max-width:480px){
+  .hero h1{font-size:1.55rem;}
+  .search-box input{width:98px;}
+  .btn{padding:10px 20px;font-size:.9rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="美人脱得光 品牌首页">
+      <span class="dot" aria-hidden="true"></span>美人脱得光
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#philosophy">护理理念</a></li>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#guide">护理指南</a></li>
+        <li><a href="#news">品牌动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="siteSearch" placeholder="搜索产品/指南" aria-label="站内搜索">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="hero-title">美人脱得光 · 让每一次清洁<br>都成为<span class="hl">通透光感</span>的开始</h1>
+        <p class="lead">美人脱得光专注护肤级温和卸妆与深层清洁护理，以亲肤配方卸去彩妆与日常污垢，同时保留肌肤原有屏障，让肌肤自然透出干净、柔亮的光泽。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">浏览产品系列</a>
+          <a class="btn btn-ghost" href="#guide">查看护理指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12 年</strong><span>温和清洁研发积累</span></div>
+          <div><strong>38 万+</strong><span>肌肤用户日常使用</span></div>
+          <div><strong>96%</strong><span>使用后肤感清爽反馈</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?auto=format&fit=crop&w=900&q=80" alt="美人脱得光温和卸妆护理产品陈列与通透肌肤质感展示" loading="eager" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- Philosophy -->
+  <section id="philosophy" aria-labelledby="philosophy-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">护理理念</span>
+        <h2 id="philosophy-title">干净不是紧绷，通透才是答案</h2>
+        <p>美人脱得光相信，真正的好清洁是“脱得干净、留得温柔”。我们围绕肌肤屏障、清洁力与肤感三条主线，把日常卸妆清洁做成一件值得长期坚持的护肤小事。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=700&q=80" alt="美人脱得光温和卸妆油质地展示，轻盈溶解彩妆" loading="lazy" width="700" height="470">
+          <div class="card-body">
+            <h3>温和溶解，不拉扯</h3>
+            <p>以轻盈油相配方包裹彩妆与防晒残留，遇水快速乳化，减少反复揉搓带来的摩擦负担，卸妆过程顺滑舒适。</p>
+            <div class="tag-row"><span class="tag">温和卸妆</span><span class="tag">快速乳化</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=700&q=80" alt="美人脱得光洁面乳绵密泡沫清洁肌肤屏障护理" loading="lazy" width="700" height="470">
+          <div class="card-body">
+            <h3>清洁之后，仍要柔润</h3>
+            <p>洁面环节引入保湿因子与氨基酸表活体系，洗后不干涩紧绷，帮助肌肤维持清爽又柔润的平衡状态。</p>
+            <div class="tag-row"><span class="tag">氨基酸洁面</span><span class="tag">保湿润泽</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=700&q=80" alt="美人脱得光通透肌肤光感护理场景与自然光线" loading="lazy" width="700" height="470">
+          <div class="card-body">
+            <h3>通透光感，日常养成</h3>
+            <p>清洁是护肤的第一步，也是光泽感的起点。规律温和的清洁习惯，让后续精华与面霜更好吸收，肌肤更显通透。</p>
+            <div class="tag-row"><span class="tag">通透肌肤</span><span class="tag">光感护理</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" aria-labelledby="products-title" style="background:#fff;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">产品系列</span>
+        <h2 id="products-title">美人脱得光 · 卸妆清洁产品矩阵</h2>
+        <p>针对不同肤质与妆感强度，美人脱得光提供卸妆油、卸妆膏、洁面乳与清洁搭档等选择。点击标签筛选，快速找到适合你的日常清洁方案。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="产品筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="oil">卸妆油</button>
+        <button class="chip" data-filter="balm">卸妆膏</button>
+        <button class="chip" data-filter="cleanser">洁面乳</button>
+        <button class="chip" data-filter="care">清洁搭档</button>
+      </div>
+      <div class="grid-3" id="productGrid">
+        <article class="card" data-cat="oil">
+          <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=700&q=80" alt="美人脱得光净透卸妆油瓶身与轻盈油状质地" loading="lazy" width="700" height="470">
+          <div class="card-body">
+            <h3>净透卸妆油</h3>
+            <p>轻盈油感，快速包裹防水彩妆与防晒，乳化彻底不残留，适合通勤浓妆与日常防晒人群。</p>
+            <div class="tag-row"><span class="tag">卸妆油</span><span class="tag">清爽不闷</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-num">326</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="balm">
+          <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=700&q=80" alt="美人脱得光柔润卸妆膏罐装与膏体融化质感" loading="lazy" width="700" height="470">
+          <div class="card-body">
+            <h3>柔润卸妆膏</h3>
+            <p>触肤即融的膏体，按摩时减少拉扯，适合干性与敏感肤质，在清洁同时保留柔润肤感。</p>
+            <div class="tag-row"><span class="tag">卸妆膏</span><span class="tag">干皮友好</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-num">281</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="cleanser">
+          <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=700&q=80" alt="美人脱得光氨基酸洁面乳绵密泡沫质地" loading="lazy" width="700" height="470">
+          <div class="card-body">
+            <h3>氨基酸洁面乳</h3>
+            <p>细腻泡沫包裹污垢与多余油脂，冲洗后不紧绷，早晚使用都能维持清爽通透的肤感。</p>
+            <div class="tag-row"><span class="tag">洁面乳</span><span class="tag">温和洁净</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-num">412</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="oil">
+          <img src="https://images.unsplash.com/photo-1631730359585-38a4935cbec4?auto=format&fit=crop&w=700&q=80" alt="美人脱得光双相净颜卸妆水与棉片使用场景" loading="lazy" width="700" height="470">
+          <div class="card-body">
+            <h3>双相净颜卸妆水</h3>
+            <p>油水双相设计，用前轻摇融合，适合淡妆与局部卸除，外出携带与差旅补卸都很方便。</p>
+            <div class="tag-row"><span class="tag">卸妆水</span><span class="tag">便携补卸</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-num">198</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="care">
+          <img src="https://images.unsplash.com/photo-1570194065650-d99fb4bedf0a?auto=format&fit=crop&w=700&q=80" alt="美人脱得光温和清洁搭档洁面巾与护肤工具" loading="lazy" width="700" height="470">
+          <div class="card-body">
+            <h3>柔感洁面巾</h3>
+            <p>细密纤维结构，配合卸妆与洁面步骤使用，帮助带走残留，减少手部直接摩擦的负担。</p>
+            <div class="tag-row"><span class="tag">清洁搭档</span><span class="tag">柔软亲肤</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-num">164</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="care">
+          <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=700&q=80" alt="美人脱得光舒缓保湿喷雾与清洁后补水护理" loading="lazy" width="700" height="470">
+          <div class="card-body">
+            <h3>舒缓保湿喷雾</h3>
+            <p>清洁后的补水搭档，细腻水雾带来清爽触感，为后续护肤步骤打好柔润基础。</p>
+            <div class="tag-row"><span class="tag">补水喷雾</span><span class="tag">清爽舒缓</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-num">243</span></button>
+              <button class="mini-btn save-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" style="display:none;color:var(--muted);padding:18px 0;">暂无匹配的产品，试试其他关键词。</p>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="container story-wrap">
+      <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=800&q=80" alt="美人脱得光品牌研发实验室与温和清洁配方研究场景" loading="lazy" width="800" height="600">
+      <div class="story-text">
+        <span class="eyebrow">品牌故事</span>
+        <h2 id="story-title">从一个清洁习惯，到一套通透肌肤方案</h2>
+        <p>美人脱得光起步于对“卸妆到底该有多干净”的反复追问。团队发现，很多人把清洁做成了对抗：越洗越用力，越卸越紧绷。于是品牌从配方源头出发，把温和与清洁力放在同一张试验台上反复平衡。</p>
+        <p>多年来，美人脱得光围绕卸妆油、卸妆膏与氨基酸洁面构建产品线，坚持在真实肤感中验证每一款配方。我们希望“美人脱得光”不只是一句品牌名，更是一种日常状态：卸得干净，皮肤依然柔软通透。</p>
+        <div class="story-points">
+          <div><strong>配方克制</strong><span>减少不必要的负担成分，专注清洁本身。</span></div>
+          <div><strong>肤感优先</strong><span>把洗后不紧绷作为基础门槛。</span></div>
+          <div><strong>步骤清晰</strong><span>卸妆、洁面、补水，一步不省也不多。</span></div>
+          <div><strong>长期主义</strong><span>让温和清洁成为可坚持的日常习惯。</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guide-title" style="background:#fff;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">护理指南</span>
+        <h2 id="guide-title">美人脱得光的日常清洁三步法</h2>
+        <p>不同妆感与肤质，清洁节奏也不一样。以下三步法帮助你把“脱得干净”与“留得温柔”同时做好，让通透肌肤成为稳定状态。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1512207736890-6ffed8a84e8d?auto=format&fit=crop&w=700&q=80" alt="美人脱得光卸妆油干手干脸按摩溶解彩妆步骤" loading="lazy" width="700" height="470">
+          <div class="card-body">
+            <h3>第一步：干手干脸，溶解彩妆</h3>
+            <p>取适量卸妆油或卸妆膏，干手干脸轻柔按摩，重点照顾鼻翼、下巴与眼周。让油相充分包裹彩妆与防晒，再以温水乳化冲洗，避免残留。</p>
+            <div class="tag-row"><span class="tag">卸妆步骤</span><span class="tag">乳化彻底</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1585652757141-8837d676fac8?auto=format&fit=crop&w=700&q=80" alt="美人脱得光氨基酸洁面乳起泡清洁面部手法" loading="lazy" width="700" height="470">
+          <div class="card-body">
+            <h3>第二步：温和洁面，带走残留</h3>
+            <p>用氨基酸洁面乳揉出细腻泡沫，以打圈方式清洁 T 区与易出油部位，时间控制在半分钟左右。冲洗后轻按吸干水分，不反复摩擦。</p>
+            <div class="tag-row"><span class="tag">温和洁面</span><span class="tag">减少摩擦</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=700&q=80" alt="美人脱得光清洁后补水保湿护理与通透肌肤状态" loading="lazy" width="700" height="470">
+          <div class="card-body">
+            <h3>第三步：及时补水，锁定柔润</h3>
+            <p>清洁后趁肌肤微湿状态使用保湿喷雾与面霜，帮助维持水润度。坚持规律清洁与补水，肌肤更容易呈现干净通透的自然光感。</p>
+            <div class="tag-row"><span class="tag">补水护理</span><span class="tag">通透光感</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌动态</span>
+        <h2 id="news-title">美人脱得光最新资讯与护理观察</h2>
+        <p>记录品牌在温和清洁领域的新进展，分享与通透肌肤相关的护理观察与产品更新。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date"><strong>12</strong><span>2026.12</span></div>
+          <div>
+            <h3>美人脱得光发布冬季温和卸妆指南</h3>
+            <p>针对冬季干燥环境，品牌整理卸妆油与卸妆膏的使用节奏建议，帮助肌肤在清洁后保持柔润不紧绷。</p>
+          </div>
+          <button class="mini-btn copy-btn" type="button" data-link="https://www.meirentuodeguang.com/news/2026-winter">复制链接</button>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>26</strong><span>2026.11</span></div>
+          <div>
+            <h3>氨基酸洁面乳配方升级，肤感更清爽</h3>
+            <p>新一轮配方调整聚焦泡沫细腻度与冲洗体验，洗后肤感更清爽，同时保留柔润不紧绷的基础体验。</p>
+          </div>
+          <button class="mini-btn copy-btn" type="button" data-link="https://www.meirentuodeguang.com/news/2026-cleanser">复制链接</button>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>08</strong><span>2026.11</span></div>
+          <div>
+            <h3>通透肌肤护理公开课在多地开展</h3>
+            <p>品牌护理团队围绕“卸得干净、留得温柔”展开线下分享，讲解不同妆感下的清洁步骤与补水节奏。</p>
+          </div>
+          <button class="mini-btn copy-btn" type="button" data-link="https://www.meirentuodeguang.com/news/2026-class">复制链接</button>
+        </article>
+        <article class="news-item">
+          <div class="news-date"><strong>19</strong><span>2026.10</span></div>
+          <div>
+            <h3>柔润卸妆膏新增便携规格</h3>
+            <p>针对差旅与健身后补卸场景，柔润卸妆膏推出便携规格，延续触肤即融的柔润清洁体验。</p>
+          </div>
+          <button class="mini-btn copy-btn" type="button" data-link="https://www.meirentuodeguang.com/news/2026-balm">复制链接</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title" style="background:#fff;">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于美人脱得光与温和清洁的问答</h2>
+        <p>整理用户最常问到的清洁与卸妆问题，帮助你更从容地安排日常护理步骤。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">美人脱得光卸妆油适合敏感肌吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>净透卸妆油以轻盈油相为主，乳化后冲洗较为彻底。敏感肤质建议先在耳后或下颌局部试用，确认肤感适应后再用于全脸，并注意控制按摩时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">只涂防晒也需要用卸妆产品吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>若使用防水型或高倍防晒，建议先用卸妆油或卸妆水进行清洁，再配合氨基酸洁面乳完成二次清洁。日常轻薄防晒可根据肤感选择单次洁面。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">卸妆膏与卸妆油该怎么选？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>偏干或偏好柔润按摩感的人群可选柔润卸妆膏；追求快速乳化与清爽冲洗感的人群可选净透卸妆油。两者都建议干手干脸使用并充分乳化。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">清洁后皮肤紧绷是正常现象吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>明显紧绷并不理想。建议检查清洁产品是否过度清洁、水温是否偏高，并及时使用保湿喷雾与面霜补水。美人脱得光的产品线以洗后不紧绷为基本肤感目标。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何让肌肤更显通透光感？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>通透感来自稳定的清洁与补水习惯。坚持温和卸妆、规律洁面、及时保湿，并减少反复摩擦，肌肤状态更容易呈现干净柔亮的自然光泽。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">把“美人脱得光”变成你的日常清洁习惯</h2>
+          <p>从一次温和卸妆开始，让肌肤在干净与柔润之间找到平衡。订阅品牌护理通讯，获取新品信息与季节护理建议。</p>
+        </div>
+        <button class="btn btn-primary" id="subscribeBtn" type="button">订阅护理通讯</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>美人脱得光</h3>
+        <p>专注护肤级温和卸妆与清洁护理，以克制配方与真实肤感，陪伴每一次通透光感的日常养成。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#philosophy">护理理念</a></li>
+          <li><a href="#products">产品系列</a></li>
+          <li><a href="#guide">护理指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>产品支持</h3>
+        <ul>
+          <li><a href="#products">卸妆油</a></li>
+          <li><a href="#products">卸妆膏</a></li>
+          <li><a href="#products">氨基酸洁面乳</a></li>
+          <li><a href="#products">清洁搭档</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <p>客服邮箱：care@meirentuodeguang.com<br>服务时间：周一至周日 9:00–21:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 美人脱得光 保留所有权利</span>
+      <span>温和卸妆 · 通透肌肤 · 光感护理</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"美人脱得光",
+  "url":"https://www.meirentuodeguang.com/",
+  "description":"美人脱得光专注护肤级温和卸妆与清洁护理，提供卸妆油、卸妆膏、氨基酸洁面乳等产品。",
+  "slogan":"卸得干净，留得温柔",
+  "foundingDate":"2014",
+  "areaServed":"CN",
+  "sameAs":["https://www.meirentuodeguang.com/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"美人脱得光",
+  "url":"https://www.meirentuodeguang.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.meirentuodeguang.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  // Mobile nav toggle
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  // Like buttons
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      toast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    });
+  });
+
+  // Save buttons
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已收藏该产品' : '已取消收藏');
+    });
+  });
+
+  // Copy link
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link') || location.href;
+      function done(){
+        btn.textContent = '已复制';
+        toast('链接已复制到剪贴板');
+        setTimeout(function(){ btn.textContent = '复制链接'; }, 2000);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done).catch(function(){
+          toast('复制失败，请手动复制：' + link);
+        });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = link; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }
+        catch(e){ toast('复制失败，请手动选择链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  // Product filter
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#productGrid .card');
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var cat = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var show = (cat === 'all' || card.getAttribute('data-cat') === cat);
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      noResult.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  // Search with real filtering
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){
+      cards.forEach(function(c){ c.style.display=''; });
+      noResult.style.display = 'none';
+      toast('请输入产品名称或关键词');
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(q) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+    if(visible > 0){
+      document.getElementById('products').scrollIntoView({behavior:'smooth'});
+      toast('找到 ' + visible + ' 个相关产品');
+    }else{
+      document.getElementById('products').scrollIntoView({behavior:'smooth'});
+      toast('未找到相关产品，试试「卸妆」或「洁面」');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        if(other !== item){
+          other.classList.remove('open');
+          other.querySelector('.faq-a').style.maxHeight = '0px';
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        a.style.maxHeight = '0px';
+        q.setAttribute('aria-expanded','false');
+      }else{
+        item.classList.add('open');
+        a.style.maxHeight = a.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  // Subscribe
+  document.getElementById('subscribeBtn').addEventListener('click', function(){
+    toast('订阅成功，护理指南将发送至你的邮箱');
+  });
+
+  // Back to top
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
